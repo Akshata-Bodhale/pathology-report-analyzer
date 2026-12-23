@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+# private data (medical reports, exports, database dumps)
+*.pdf
+*.csv
+my_data.json
+*.dump
+*backup*.sql
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
